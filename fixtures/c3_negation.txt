@@ -1,0 +1,10 @@
+Test Candidate Three
+Email: candidate.three@example.invalid
+Summary: Backend engineer with 6 years of experience.
+Skills: Python, PostgreSQL, Django, Docker, GitLab CI
+Experience:
+- Built payment APIs in Python and Django at Example Corp (2019-2025)
+- Managed PostgreSQL databases at scale
+- Familiar with Docker but no experience with Kubernetes
+- Set up GitLab CI pipelines for deployments
+Education: BSc Computer Science, Test University
