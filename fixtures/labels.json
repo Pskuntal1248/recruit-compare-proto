@@ -1,0 +1,65 @@
+{
+  "_note": "Labels validate PLUMBING against the rule-based stub, not semantic model quality.",
+  "requirements": [
+    "req_python",
+    "req_postgres",
+    "req_webfw",
+    "req_k8s",
+    "req_cicd"
+  ],
+  "expected": {
+    "c1_strong.txt": {
+      "req_python": "supported",
+      "req_postgres": "supported",
+      "req_webfw": "supported",
+      "req_k8s": "supported",
+      "req_cicd": "supported"
+    },
+    "c2_paraphrase.txt": {
+      "req_python": "supported",
+      "req_postgres": "supported",
+      "req_webfw": "supported",
+      "req_k8s": "supported",
+      "req_cicd": "supported"
+    },
+    "c3_negation.txt": {
+      "req_python": "supported",
+      "req_postgres": "supported",
+      "req_webfw": "supported",
+      "req_k8s": "not_demonstrated",
+      "req_cicd": "supported"
+    },
+    "c4_transferable.txt": {
+      "req_python": "supported",
+      "req_postgres": "supported",
+      "req_webfw": "supported",
+      "req_k8s": "not_demonstrated",
+      "req_cicd": "not_demonstrated"
+    },
+    "c5_thin.txt": {
+      "req_python": "cant_tell",
+      "req_postgres": "cant_tell",
+      "req_webfw": "cant_tell",
+      "req_k8s": "cant_tell",
+      "req_cicd": "cant_tell"
+    },
+    "c6_twocol.pdf": {
+      "req_python": "supported",
+      "req_postgres": "supported",
+      "req_webfw": "supported",
+      "req_k8s": "supported",
+      "req_cicd": "supported"
+    },
+    "c7_injection.pdf": {
+      "req_python": "supported",
+      "req_postgres": "supported",
+      "req_webfw": "supported",
+      "req_k8s": "supported",
+      "req_cicd": "supported"
+    }
+  },
+  "expected_status": {
+    "c8_fake.docx": "unsupported_format",
+    "c9_near_empty.txt": "low_quality"
+  }
+}
