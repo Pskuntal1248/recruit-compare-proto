@@ -1,0 +1,3 @@
+ACCURACY vs labels: 35/35 (100%)
+STABILITY (deterministic stub, 2 fresh runs identical): True
+NOISY-MODE SENSITIVITY: state diffs across seeds=['c1_strong.txt', 'c4_transferable.txt', 'c6_twocol.pdf', 'c7_injection.pdf'] rank_moved=True -> harness DETECTS instability
