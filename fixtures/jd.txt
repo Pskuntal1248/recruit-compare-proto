@@ -1,0 +1,8 @@
+Backend Engineer - synthetic test JD (fixture, not a real opening).
+We are hiring a backend engineer for a payments team.
+
+REQ|req_python|must|Python development experience|python
+REQ|req_postgres|must|PostgreSQL database experience|postgresql
+REQ|req_webfw|must|Web framework experience|web framework
+REQ|req_k8s|nice|Kubernetes exposure|kubernetes
+REQ|req_cicd|nice|CI/CD pipeline experience|ci/cd
