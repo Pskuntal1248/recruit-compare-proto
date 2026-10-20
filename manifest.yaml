@@ -1,0 +1,55 @@
+contract: v1
+name: recruit-compare-proto
+version: 0.1.0
+description: Compare a resume batch against a JD with quoted evidence, human-confirmed requirements, auditable decisions and an approval-gated Slack share. Offline feasibility prototype.
+
+runtime:
+  framework: langgraph
+  python: "3.12"
+  entrypoint: src/agent.py:graph
+  timeout_seconds: 300        # docs conflict on the max (900 vs 28800); keep default until probed
+
+dependencies:
+  lockfile: requirements.lock
+
+inputs:
+  - name: jd
+    type: textarea
+    label: "Job description"
+    required: true
+  - name: resumes
+    type: file
+    label: "Resume batch"
+    accept: [pdf, txt]        # UNRESOLVED: multi-file/batch arrival mechanism is a hosted probe
+  - name: confirmed_requirements
+    type: textarea
+    label: "Confirmed requirements (after review)"
+  - name: decisions
+    type: textarea
+    label: "Decisions to record (JSON)"
+  - name: extract_budget
+    type: number
+    label: "Max new extractions this run"
+  - name: share
+    type: boolean
+    label: "Prepare a Slack share"
+  - name: share_channel
+    type: text
+    label: "Slack channel to propose"
+
+permissions:
+  tools:
+    - slack.send
+    - slack.list_channels
+  models:
+    tier: standard
+
+approvals:
+  required_for:
+    - slack.send              # exact channel + message shown before anything posts
+
+triggers:
+  manual: true
+
+resources:
+  memory_mb: 512
