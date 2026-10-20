@@ -1,0 +1,10 @@
+Test Candidate Two
+Email: candidate.two@example.invalid
+Summary: Backend engineer, 6 years.
+Skills: python, Postgres, django web framework, K8s, gitlab ci
+Experience:
+- Wrote payment services in python at Example Corp (2019-2025)
+- Ran Postgres databases in production
+- Deployed services on K8s
+- Maintained gitlab ci pipelines
+Education: BSc Computer Science, Test University
