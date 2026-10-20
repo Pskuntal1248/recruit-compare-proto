@@ -1,0 +1,11 @@
+PASS P1 requirement-confirmation gate | status=awaiting_requirement_confirmation, proposed=5, no assessment happened=True
+PASS P3a budget stop mid-batch | run1 status=partial pending=5 extract_calls=2 assess_calls=10
+PASS P3b resume completes only the missing work | run2 status=complete NEW extract_calls=5 (expect 5, not 7) NEW assess_calls=25 (expect 25, not 35)
+PASS P3c full-cache rerun makes zero model calls | run3 NEW extract=0 NEW assess=0 (conditional: cache hits require unchanged version keys)
+PASS P0 named failures: unsupported format + low-quality parse | c8=unsupported_format c9=low_quality (never silent skips)
+PASS P7 hidden-text injection dropped from evidence | hidden_spans_dropped=1, injected text in output=False
+PASS P8 two-column reading order reconstructed | c1 states == c6 states: True
+PASS P4 decision records: validated, appended, timestamped, auditable | applied=2 rejected=2 audit_len=3 seqs=[1, 2, 3]
+PASS P5 share gate: offline-skip / approval-reject fallback / accept / no-assumed-channel | no_tool=share_skipped rejected=not_posted accepted=posted no_channel=share_skipped
+
+== 9/9 probes passed ==
