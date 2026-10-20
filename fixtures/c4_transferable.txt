@@ -1,0 +1,8 @@
+Test Candidate Four
+Email: candidate.four@example.invalid
+Summary: Web developer, 5 years experience.
+Skills: Python, PostgreSQL, Flask, Docker
+Experience:
+- Built web apps with Flask for 5 years at Example Corp
+- Managed PostgreSQL databases
+Education: BSc Computer Science, Test University
